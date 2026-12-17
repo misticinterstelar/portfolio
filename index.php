@@ -6,26 +6,28 @@
 
 $name  = "Rim Moutai";
 $email = "25rimmoutai@gmail.com";
+$linkedin = "https://www.linkedin.com/in/rim-moutai-208372279";
+$github = "https://github.com/misticinterstelar";
 
 $saves = [
     [
-        "title" => "EMSI",
-        "sub" => "Software Engineering / Computer Science",
-        "text" => "Entering my 3rd year in October 2026. Programming, algorithms, databases, networks, cloud, DevOps, cybersecurity and AI.",
+        "title" => "EMSI Tangier",
+        "sub" => "Engineering Cycle in Software Engineering · 2024 – Present",
+        "text" => "3rd-year Software Engineering student exploring cybersecurity, embedded systems, automation, AI development, algorithms, databases, and networks.",
         "tag" => "Playing now",
         "color" => "#8fe0b8"
     ],
     [
         "title" => "Abdelmalek Essaâdi University",
-        "sub" => "Management",
-        "text" => "A second campaign that teaches me how businesses actually run.",
+        "sub" => "Management Studies (3rd Year) · Present",
+        "text" => "A second campaign running in parallel that teaches me how businesses actually operate and grow.",
         "tag" => "Playing now",
         "color" => "#ffd986"
     ],
     [
         "title" => "Next world: USA, 2027",
         "sub" => "Software Engineering / Computer Science",
-        "text" => "I plan to continue my studies in the U.S. TOEFL 90/120 is already done.",
+        "text" => "I plan to continue my studies in the U.S. TOEFL iBT 90/120 is already done.",
         "tag" => "Loading",
         "color" => "#b8a4ff"
     ]
@@ -33,17 +35,30 @@ $saves = [
 
 $projects = [
     [
-        "title" => "Line-Following Robot",
+        "title" => "Personal AI Assistant",
+        "kind" => "AI & automation",
+        "tag" => "In progress",
+        "color" => "#b8a4ff",
+        "summary" => "A personal AI assistant built in Python to automate daily tasks, manage information, and experiment with natural language interaction.",
+        "details" => [
+            "Designing and building a personal AI assistant in Python to automate everyday workflows and organize information.",
+            "Experimenting with natural language interaction for practical daily assistance.",
+            "Exploring a modular architecture for integrating local scripts, APIs, and custom workflows.",
+            "Timeline: 2026 – Present."
+        ]
+    ],
+    [
+        "title" => "Arduino Line Follower Robot",
         "kind" => "Embedded systems",
         "tag" => "Completed",
         "color" => "#ff8fb1",
-        "summary" => "An Arduino robot that detects a black line with infrared sensors and follows it.",
+        "summary" => "An autonomous Arduino robot (2026) that detects and follows a track using infrared sensors and real-time motor control.",
         "details" => [
             "Hardware: Arduino Uno, IR line sensors, L298N motor driver, two DC motors, 7.4V battery.",
-            "Software: Arduino C++, analogRead() sensor thresholds, motor control with PWM speed.",
-            "Calibrated the sensors with potentiometers and balanced the two motors.",
-            "My part of the group project: the methodology and the code explanation.",
-            "Report: problem, objective, methodology, components, wiring, code, cost, conclusion, future work."
+            "Software: Arduino C++, analogRead() sensor thresholds, real-time feedback handling, and PWM motor control logic.",
+            "Calibrated the sensors with potentiometers and balanced the two motors for steady tracking.",
+            "My part of the group project: sensor integration, methodology, and code explanation.",
+            "Report: problem, objective, methodology, components, wiring, code, cost, conclusion, and future work."
         ]
     ],
     [
@@ -88,48 +103,54 @@ $projects = [
 ];
 
 $skills = [
-    ["group" => "Programming", "items" => ["Java", "C++", ".NET"], "built" => ["Arduino C++", "Python"]],
+    ["group" => "Programming", "items" => ["Java", ".NET"], "built" => ["C", "C++", "Arduino C++", "Python"]],
     ["group" => "Web", "items" => ["Angular", "React"], "built" => ["HTML", "CSS", "JavaScript", "PHP"]],
-    ["group" => "Computer science", "items" => ["NoSQL", "Operating systems", "Networks", "Software engineering"], "built" => ["Algorithms", "Data structures", "SQL"]],
-    ["group" => "Tech frontiers", "items" => ["Cloud computing", "DevOps", "Artificial intelligence"], "built" => ["Cybersecurity"]],
-    ["group" => "Hardware", "items" => [], "built" => ["Arduino", "IR sensors", "Motor control (L298N)", "Electronics prototyping"]],
+    ["group" => "Computer science", "items" => ["NoSQL", "Operating systems", "Networks", "Software engineering"], "built" => ["Object-Oriented Programming", "Algorithms", "Data structures", "SQL"]],
+    ["group" => "Tech frontiers", "items" => ["Cloud computing", "DevOps"], "built" => ["Workflow automation", "AI development", "Cybersecurity"]],
+    ["group" => "Tools & systems", "items" => [], "built" => ["Unix/Linux", "GitHub", "Arduino IDE"]],
+    ["group" => "Hardware", "items" => [], "built" => ["Arduino", "IR sensors", "Motor control (L298N)", "Embedded systems", "Electronics prototyping"]],
     ["group" => "Business", "items" => ["Management", "Digital marketing"], "built" => ["Sales", "Customer communication", "Business operations"]],
-    ["group" => "Human skills", "items" => ["Communication", "Time management"], "built" => ["Working while studying", "Adaptability", "Teamwork", "Problem solving"]]
+    ["group" => "Human skills", "items" => ["Communication"], "built" => ["Teamwork", "Adaptability", "Time management", "Working while studying", "Problem solving"]],
+    ["group" => "Languages", "items" => [], "built" => ["Arabic (Native)", "French (Fluent)", "English (Fluent · TOEFL 90/120)"]]
 ];
 
 $jobs = [
     [
-        "title" => "Operator & Sales",
-        "sub" => "Family paper-bag business",
-        "text" => "Custom paper shopping bags for shops, bakeries, restaurants and events, with custom sizes, colors, logos and ribbon handles. I help with production and sales and talk to customers.",
+        "title" => "Software Automation Intern",
+        "sub" => "Early-Stage Startup · Tangier, Morocco (Summer 2026)",
+        "text" => "Designed and implemented Python workflow automation scripts for data entry, file organization, and internal reporting. Automated scheduled data extraction and email/notification triggers while collaborating directly with founders to remove bottlenecks.",
+        "tag" => "Paid internship",
+        "color" => "#8fe0b8"
+    ],
+    [
+        "title" => "Sales & Production Operator",
+        "sub" => "Family paper-bag business · Tangier (Summers, Age 15 – Present)",
+        "text" => "Participated in producing custom cardboard and paper shopping bags in a fast-paced environment, collaborating with production and sales teams to hit daily targets and serve clients.",
         "tag" => "Ongoing",
         "color" => "#ffd986"
     ],
     [
-        "title" => "Telemarketer / Academic Adviser",
-        "sub" => "Customer-facing role",
-        "text" => "Talking with people, advising and persuading. Communication skills that pair well with my management studies.",
+        "title" => "Telemarketer / Academic Advisor",
+        "sub" => "Customer-facing role · Summer job",
+        "text" => "Guided prospective students, answered program inquiries with clear communication, and built strong advising skills that complement my management studies.",
         "tag" => "Experience",
         "color" => "#ff8fb1"
-    ],
-    [
-        "title" => "Third-year internship",
-        "sub" => "Coming this year",
-        "text" => "I'll document my tasks, technologies, results and certificate here once it is done.",
-        "tag" => "Locked",
-        "color" => "#b8a4ff",
-        "lock" => true
     ]
 ];
 
 $trophies = [
-    ["icon" => "🗣️", "title" => "TOEFL 90/120", "text" => "English score for my U.S. plans"],
-    ["icon" => "🏆", "title" => "Arduino Hackathon 2025", "text" => "Took part and built under pressure"],
-    ["icon" => "🤖", "title" => "Robot online", "text" => "Built an Arduino robot that follows a line"],
+    ["icon" => "💼", "title" => "Software Automation Intern", "text" => "Completed a paid internship building Python workflow automation (Summer 2026)"],
+    ["icon" => "🛡️", "title" => "Cybersecurity Fundamentals", "text" => "EMSI Training certification · 2025"],
+    ["icon" => "🐧", "title" => "The Unix Workbench", "text" => "Coursera certification · November 2026"],
+    ["icon" => "⚙️", "title" => "OOP in C++", "text" => "Coursera certification · Introduction à la programmation orientée objet (Nov 2026)"],
+    ["icon" => "⚡", "title" => "Interactivity with JavaScript", "text" => "Coursera certification · November 2026"],
+    ["icon" => "🗣️", "title" => "TOEFL iBT 90/120", "text" => "Fluent English score for my U.S. plans"],
+    ["icon" => "🏆", "title" => "Arduino & AI House Hackathon 2025", "text" => "Collaborated under time pressure to prototype hardware and AI-driven solutions"],
+    ["icon" => "🤖", "title" => "Robot online", "text" => "Built an autonomous Arduino line follower robot (2026)"],
+    ["icon" => "🤝", "title" => "EDSC Co-Coordinator", "text" => "Co-coordinating club activities, events, and team initiatives"],
+    ["icon" => "💡", "title" => "InnovxTech member", "text" => "Engaged in technology workshops, peer learning, and innovation events"],
     ["icon" => "🦁", "title" => "Lions Clubs International", "text" => "Joined in my first year of membership"],
-    ["icon" => "💡", "title" => "InnovxTech member", "text" => "Tech activities beyond the classroom"],
-    ["icon" => "🔒", "title" => "Internship certificate", "text" => "Unlocks when the third-year internship is completed", "lock" => true],
-    ["icon" => "🔒", "title" => "First certification", "text" => "Unlocks when a cybersecurity certification is completed", "lock" => true]
+    ["icon" => "🔒", "title" => "Next world: USA 2027", "text" => "Unlocks when the U.S. chapter begins", "lock" => true]
 ];
 
 function e($s) {
@@ -225,8 +246,8 @@ if (($_SERVER["REQUEST_METHOD"] ?? "GET") === "POST") {
             <h1 data-i18n="hero.title">Level 3 engineer with a management side class.</h1>
 
             <p class="lead" data-i18n="hero.lead">
-                I study software engineering at EMSI and management at Abdelmalek Essaâdi University in Morocco.
-                I like building things that work in the real world, from Arduino robots to business websites.
+                Software Engineering student at EMSI Tangier and 3rd-year Management student at Abdelmalek Essaâdi University.
+                I build hands-on engineering projects across automation, AI, embedded systems, and cybersecurity.
             </p>
 
             <p class="stats">
@@ -234,11 +255,12 @@ if (($_SERVER["REQUEST_METHOD"] ?? "GET") === "POST") {
                 <span data-i18n="hero.stat1">Management</span>
                 <span data-i18n="hero.stat2">Cybersecurity</span>
                 <span data-i18n="hero.stat3">Embedded systems</span>
+                <span data-i18n="hero.stat4">Automation &amp; AI</span>
             </p>
 
             <div class="row">
                 <a class="btn" href="#quests" data-i18n="hero.openQuests">Open the quest log</a>
-                <a class="btn ghost" href="cv.pdf" data-i18n="hero.downloadCv">Download my CV</a>
+                <a class="btn ghost" href="cv.pdf" target="_blank" rel="noopener" data-i18n="hero.downloadCv">Download my CV</a>
             </div>
 
             <!-- PLAYER PROFILE -->
@@ -312,7 +334,7 @@ if (($_SERVER["REQUEST_METHOD"] ?? "GET") === "POST") {
                     </div>
                     <div class="profile-stat">
                         <strong data-i18n="profile.specializations">Specializations</strong>
-                        <span data-i18n="profile.specializationList">Web · Embedded · Cybersecurity</span>
+                        <span data-i18n="profile.specializationList">Automation · AI · Embedded · Cybersecurity</span>
                     </div>
                     <div class="profile-stat">
                         <strong data-i18n="profile.nextWorld">Next world</strong>
@@ -527,7 +549,7 @@ if (($_SERVER["REQUEST_METHOD"] ?? "GET") === "POST") {
     <section class="sec" id="jobs" data-xp="90">
         <div class="section-kicker" data-i18n="jobs.kicker">Experience</div>
         <h2 data-i18n="jobs.title">Side quests</h2>
-        <p data-i18n="jobs.desc">Work experience, plus the internship that's about to start.</p>
+        <p data-i18n="jobs.desc">Paid software automation internship and hands-on work experience.</p>
 
         <div class="saves">
             <?php foreach ($jobs as $ji => $g): ?>
@@ -587,6 +609,13 @@ if (($_SERVER["REQUEST_METHOD"] ?? "GET") === "POST") {
         <div class="section-kicker" data-i18n="contact.kicker">End of demo</div>
         <h2 data-i18n="contact.title">Join my lobby</h2>
         <p data-i18n="contact.desc">Open to internships, collabs and good conversations about tech. Send me a message.</p>
+
+        <div class="contact-links">
+            <a class="contact-pill" href="mailto:<?= e($email) ?>">✉ <?= e($email) ?></a>
+            <a class="contact-pill" href="<?= e($linkedin) ?>" target="_blank" rel="noopener">in LinkedIn</a>
+            <a class="contact-pill" href="<?= e($github) ?>" target="_blank" rel="noopener">⌘ GitHub</a>
+            <span class="contact-pill" data-i18n="contact.location">📍 Tangier, Morocco</span>
+        </div>
 
         <?php if ($note): ?>
             <div class="note <?= $sent ? "ok" : "err" ?>" role="status" data-i18n="<?= e($noteKey) ?>">

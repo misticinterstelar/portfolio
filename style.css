@@ -801,8 +801,42 @@ kbd {
 }
 
 #contact p {
-    margin: 12px auto 26px;
+    margin: 12px auto 20px;
     max-width: 42ch;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto 26px;
+    max-width: 620px;
+}
+
+.contact-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--surface);
+    color: var(--ink);
+    border: 2px solid var(--line);
+    border-radius: 99px;
+    padding: .35em 1em;
+    font-weight: 700;
+    font-size: .9rem;
+    text-decoration: none;
+    transition: transform .12s, border-color .15s, box-shadow .15s;
+}
+
+a.contact-pill {
+    border-color: var(--ink);
+    box-shadow: 0 3px 0 var(--line);
+}
+
+a.contact-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0 var(--lilac);
 }
 
 form {
